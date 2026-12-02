@@ -44,3 +44,6 @@ pytest tests
 ```
 
 Not to be confused with the Modbus reader ([lector-modbus](https://github.com/COMPUMAX-EC/lector-modbus), PM556x power meter).
+
+## Alarm report from an RMS table (synthetic)
+`python synthetic_demo/alarm_report.py` reads an RMS-per-zone CSV (timestamp + one column per zone, mm/s) and prints, per zone, peak, minutes at alert/alarm and first crossings. Thresholds are illustrative; the demo uses seeded synthetic data and tests run in CI.
